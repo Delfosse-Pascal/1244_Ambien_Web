@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="fr" data-racine="../" data-lecteur="audio">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>♫ Musique</title>
+<script>
+window.POLICES=[["Calligraphie", "'Segoe Script','Brush Script MT',cursive"], ["Georgia", "Georgia,'Times New Roman',serif"], ["Segoe UI", "'Segoe UI',system-ui,sans-serif"], ["Cambria", "Cambria,Georgia,serif"], ["Palatino Linotype", "'Palatino Linotype',Palatino,serif"], ["Trebuchet MS", "'Trebuchet MS',sans-serif"], ["Garamond", "Garamond,'Times New Roman',serif"], ["Verdana", "Verdana,Geneva,sans-serif"], ["Consolas", "Consolas,'Courier New',monospace"]];
+(function(){var d=document.documentElement,t=null,p=null;try{t=localStorage.getItem('theme');p=localStorage.getItem('police')}catch(x){}
+if(!t)t=(window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches)?'sombre':'clair';d.setAttribute('data-theme',t);
+for(var i=0;i<POLICES.length;i++)if(POLICES[i][0]===p)d.style.setProperty('--police',POLICES[i][1]);})();
+</script>
+<link rel="canonical" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/">
+<link rel="icon" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/favicondepascal.png" type="image/png">
+<link rel="icon" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/favicondepascal.ico" type="image/x-icon">
+<link rel="stylesheet" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/style.css">
+<link rel="stylesheet" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/basedusite.css">
+<script src="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/script.js" defer></script>
+<script src="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/menu.js" defer></script>
+<!-- Nos fichiers APRÈS les externes : ils ont le dernier mot -->
+<link rel="stylesheet" href="../_site/site.css">
+<script src="../_site/donnees.js" defer></script>
+<script src="../_site/site.js" defer></script>
+<script>window.PLAYLIST=[{"t": "Musique (5)", "s": "../musique/Musique%20%285%29.mp3", "o": 286.79, "z": "4:47"}, {"t": "Musique (7)", "s": "../musique/Musique%20%287%29.mp3", "o": 268.5, "z": "4:28"}, {"t": "Musique (8)", "s": "../musique/Musique%20%288%29.mp3", "o": 261.03, "z": "4:21"}, {"t": "Musique (6)", "s": "../musique/Musique%20%286%29.mp3", "o": 239.74, "z": "4:00"}, {"t": "Musique (2)", "s": "../musique/Musique%20%282%29.mp3", "o": 239.48, "z": "3:59"}, {"t": "Musique (9)", "s": "../musique/Musique%20%289%29.mp3", "o": 204.89, "z": "3:25"}, {"t": "Musique (3)", "s": "../musique/Musique%20%283%29.mp3", "o": 191.52, "z": "3:12"}, {"t": "Musique (1)", "s": "../musique/Musique%20%281%29.mp3", "o": 179.75, "z": "3:00"}, {"t": "Musique (4)", "s": "../musique/Musique%20%284%29.mp3", "o": 149.15, "z": "2:29"}];</script>
+<script src="lecteur.js" defer></script>
+</head>
+<body>
+<main class="lecteur">
+<h1>♫ Musique</h1>
+<audio id="audio" preload="metadata"></audio>
+<p id="titre-piste" aria-live="polite">—</p>
+<div class="progression"><span id="temps-ecoule">0:00</span><input id="progression" type="range" min="0" max="1000" value="0" aria-label="Progression"><span id="temps-total">0:00</span></div>
+<div class="commandes">
+  <button type="button" id="btn-prec" aria-label="Précédent">⏮</button>
+  <button type="button" id="btn-lecture" aria-label="Lecture">▶</button>
+  <button type="button" id="btn-suiv" aria-label="Suivant">⏭</button>
+  <button type="button" id="btn-alea" aria-pressed="false" aria-label="Aléatoire">🔀</button>
+  <button type="button" id="btn-repet" aria-pressed="false" aria-label="Répéter la liste">🔁</button>
+</div>
+<label class="volume">🔊 Volume <input id="volume" type="range" min="0" max="1" step="0.01" value="1"> <span id="volume-val">100 %</span></label>
+<p id="vide" class="vide" hidden>Aucune musique dans ce dossier</p>
+<ol id="liste" class="playlist" aria-label="Liste de lecture"></ol>
+</main>
+</body>
+</html>
